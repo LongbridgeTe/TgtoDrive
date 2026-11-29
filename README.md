@@ -203,3 +203,10 @@ docker compose start
 欢迎通过 [Telegram 交流群](https://telegram.me/TgtoDriveChat) 反馈问题；提供复现步骤、相关版本与必要日志时，请先移除账号、Token、Cookie、私人路径和分享提取码。
 
 如果 TgtoDrive 对你有帮助，欢迎 Star 支持。
+
+
+## Where To Ask
+- Confirmed bugs → Issues
+- Feature ideas, help and general discussion → Discussions
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
